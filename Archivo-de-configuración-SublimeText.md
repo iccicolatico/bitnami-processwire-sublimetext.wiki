@@ -1,3 +1,5 @@
+//bash
+
 {
     // The tab key will cycle through the settings when first created
     // Visit http://wbond.net/sublime_packages/sftp/settings for help
@@ -43,3 +45,5 @@
     //"remote_locale": "C",
     //"allow_config_upload": false,
 }
+
+//
