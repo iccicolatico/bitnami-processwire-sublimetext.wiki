@@ -1,4 +1,4 @@
-//bash
+
 
 {
     // The tab key will cycle through the settings when first created
@@ -46,4 +46,3 @@
     //"allow_config_upload": false,
 }
 
-//
